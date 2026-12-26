@@ -1,0 +1,11 @@
+name = "lwy-fresher-jobs-demo"
+main = "src/index.js"
+compatibility_date = "2026-10-15"
+
+[triggers]
+crons = ["0 * * * *"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "learnwithyasar-jobs"
+database_id = "REPLACE_ME"
